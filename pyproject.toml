@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "denizcilik-vtys"
+version = "1.0.0"
+description = "Denizcilik şirketi için SQLite ve Tkinter tabanlı veritabanı yönetim sistemi"
+readme = "README.md"
+requires-python = ">=3.10"
+authors = [
+    {name = "Gürel Bilgin"}
+]
+
+[project.scripts]
+denizcilik-vtys = "denizcilik_vtys.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
